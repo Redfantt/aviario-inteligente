@@ -1,0 +1,23 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+# Credenciais e configuracao privada
+firebase-key.json
+**/config.h
+*.pem
+*.key
+# PlatformIO e editores
+.pio/
+.vscode/
+.idea/
+*.code-workspace
+# Arquivos locais
+*.log
+*.zip
+*.rar
+Thumbs.db
+.DS_Store
